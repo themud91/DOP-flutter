@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="flou"/>
+      <feMerge>
+        <feMergeNode in="flou"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="lettreA" fill-rule="evenodd"
+          d="M0 100V25L25 0H75L100 25V100H78V66H22V100ZM22 46H78V32L68 21H32L22 32Z"/>
+  </defs>
+
+
+  <g id="carte" transform="translate(512 512) scale(0.64) translate(-512 -512)">
+    <rect x="212" y="132" width="600" height="760" rx="48"
+          fill="#171A1F" stroke="#39FF88" stroke-width="14" filter="url(#glow)"/>
+
+    <g fill="#39FF88">
+      <use href="#lettreA" transform="translate(260 180) scale(0.9)"/>
+      <use href="#lettreA" transform="rotate(180 512 512) translate(260 180) scale(0.9)"/>
+    </g>
+
+    <g filter="url(#glow)">
+      <g transform="translate(320 335) scale(24)">
+        <path fill="#39FF88"
+              d="M7.184 11.246A3.5 3.5 0 0 1 1 9c0-1.602 1.14-2.633 2.66-4.008C4.986 3.792 6.602 2.33 8 0c1.398 2.33 3.014 3.792 4.34 4.992C13.86 6.367 15 7.398 15 9a3.5 3.5 0 0 1-6.184 2.246 20 20 0 0 0 1.582 2.907c.231.35-.02.847-.438.847H6.04c-.419 0-.67-.497-.438-.847a20 20 0 0 0 1.582-2.907"/>
+      </g>
+    </g>
+
+    <g transform="translate(320 335) scale(24)">
+      <g fill="#0D0F12">
+        <path d="M3.6 6.7L7.3 7.9C7.4 9.3 6.4 9.9 5.4 9.8C4.2 9.7 3.5 8.5 3.6 6.7Z"/>
+        <path d="M12.4 6.7L8.7 7.9C8.6 9.3 9.6 9.9 10.6 9.8C11.8 9.7 12.5 8.5 12.4 6.7Z"/>
+        <rect x="6.1" y="10.75" width="3.8" height="0.7" rx="0.15"/>
+      </g>
+      <g fill="#39FF88">
+        <rect x="6.2" y="10.85" width="0.6" height="0.5"/>
+        <rect x="6.95" y="10.85" width="0.6" height="0.5"/>
+        <rect x="7.7" y="10.85" width="0.6" height="0.5"/>
+        <rect x="8.45" y="10.85" width="0.6" height="0.5"/>
+        <rect x="9.2" y="10.85" width="0.6" height="0.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320">
+  <defs>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="flou"/>
+      <feMerge>
+        <feMergeNode in="flou"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g fill="#39FF88" fill-rule="evenodd" filter="url(#glow)"
+     transform="translate(88 80) scale(1.6)">
+    <path d="M0 0H70L90 20V80L70 100H0ZM20 20V80H62L70 72V28L62 20Z"/>
+    <rect x="100" y="80" width="20" height="20"/>
+    <path d="M155 0H205L225 20V80L205 100H155L135 80V20ZM155 28L163 20H197L205 28V72L197 80H163L155 72Z"/>
+    <rect x="235" y="80" width="20" height="20"/>
+    <path d="M270 0H340L360 20V45L340 65H290V100H270ZM290 20V45H332L340 37V28L332 20Z"/>
+    <rect x="370" y="80" width="20" height="20"/>
+  </g>
+</svg>
